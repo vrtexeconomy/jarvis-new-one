@@ -1,3 +1,0 @@
-customtkinter
-google-genai
-psutil
